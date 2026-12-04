@@ -4,6 +4,40 @@ A real-time shared script display — all devices stay in sync automatically.
 
 ---
 
+## Project Resources & Handoff
+
+**Status: Handoff in Progress**
+
+This repository contains the updated ADAPT Stage Prompter. Handoff materials are currently being organized for ADAPT and its IT team. This is not yet a finalized production deployment package.
+
+### Project Links
+
+| Resource | Link |
+| --- | --- |
+| Source Code (Latest Updates) | [GitHub Repository](https://github.com/lisa-0831/ADAPT-stage-prompter) |
+| Shared Handoff Folder | [Google Drive Folder](https://drive.google.com/drive/folders/1-MGyuhV_hBfTOIRoqfro1sdYzr0piFsu?usp=sharing) |
+| Project Presentation | [Presentation Slides](https://docs.google.com/presentation/d/18dmmArxpQ2eUyv4BWyGsc-07QtSA1ll-/edit?usp=drive_link&ouid=104680428461038853959&rtpof=true&sd=true) |
+| Feature Demo | [Demo Video](https://youtu.be/XXdxZkW6HO4?si=gtJgOkZMz7OReEMl) |
+
+### What's Included
+
+- **Project Overview:** New features and improvements.
+- **Source Code:** Latest implementation and development updates.
+- **Documentation:** Setup instructions, script management, persistent storage, and backup guidance.
+- **IT Considerations:** Hosting, security, and deployment requirements.
+
+### Handoff Notes
+
+- GitHub is the primary source for the latest code updates.
+- Google Drive contains supporting presentations, videos, and handoff materials.
+- The updated application has been tested locally.
+- Production hosting, network access, and operational deployment remain pending ADAPT IT review.
+- Handoff materials are still being finalized and may be updated.
+
+Please refer to this README for the latest project information and resources.
+
+---
+
 ## Quick Start
 
 ### 1. Install dependencies
